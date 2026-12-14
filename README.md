@@ -34,11 +34,17 @@ H1 器件           L1 从开关到逻辑门
 - `docs/` — 课程大纲、决策记录、板卡资料
 - `evidence/` — 验收证据（日志/截图/波形导出）
 
-## 环境（2026-12-14 定）
+## 环境（2026-12-14 修订：四类环境，各司其职）
 
-- **实验主力 = Windows（OMEN）**：Digital + Icarus Verilog（含 GTKWave）+ Git Bash
-- **AI 服务器（Linux）**：长构建/大仿真（Verilator/LiteX/Buildroot），后台跑+写日志
-- 三环境（Windows/Mac/服务器）共享同一 GitHub 仓库
+| 环境 | 角色 | 工具栈 | 什么时候用 |
+|---|---|---|---|
+| **Windows（OMEN）** | 日常实验主力 | Digital + Icarus Verilog（含 GTKWave）+ Git Bash | 小/中仿真、GUI、波形查看 |
+| **Mac** | 日常实验备选 | Digital + Verilator（brew）+ GTKWave | 与 Windows 等价，随手用 |
+| **Linux 开发机（WSL / 树莓派 / 单板）** | 轻量 Linux 侧 | 与服务器同栈的小型子集（iverilog/verilator/gcc/git） | Linux 侧日常开发与轻量验证 |
+| **AI 服务器（Linux，Pop!_OS，32 核/62G）** | **重载专用**：大型构建、长仿真、综合、CI | Verilator/LiteX/Buildroot/Qt/Vivado(未来) | **仅当任务耗资源时**（全 SoC 仿真、bitstream、批量扫描）；一律后台跑+写日志 |
+
+原则：**本机能做的不到服务器做**；上服务器必须 `nohup/setsid` 后台 + 日志落盘（连接会断，任务不能断）。
+四环境共享同一 GitHub 仓库；Git 是唯一同步通道。
 
 ## 硬件
 

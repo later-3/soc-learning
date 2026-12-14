@@ -49,6 +49,19 @@
 | ysyxSoC（自建 SoC 框架） | LiteX（开源）+ 我们自己的总线集成 | L12 |
 | 学习记录制度 | 验收句 + 思考题书面作答 | 全程 |
 
+## 环境矩阵（2026-12-14 修订）
+
+| 环境 | 定位 | 装什么 | 纪律 |
+|---|---|---|---|
+| Windows（OMEN） | 日常实验主力 | Digital + Icarus Verilog + GTKWave + Git Bash | 小中仿真在本地 |
+| Mac | 日常备选 | Digital + Verilator + GTKWave | 同上 |
+| Linux 开发机（WSL/树莓派/单板） | Linux 侧日常 | iverilog/verilator/gcc/git 轻量子集 | 轻量验证 |
+| AI 服务器 | 重载专用 | Verilator/LiteX/Buildroot/Qt/Vivado | **仅重载**；后台+日志；本机能做的不上来 |
+
+> 重载判定（经验值）：全 SoC 仿真（分钟级以上）、bitstream 生成、批量扫描（>100 组）、
+> Buildroot 全量构建 → 上服务器；其余本地。
+> 上服务器纪律：`nohup/setsid` + `flock` 单实例 + 日志落盘（2026-12-13 MaxStartups 教训）。
+
 ## 待安装清单
 
 | 工具 | 机器 | 许可 | 状态 |

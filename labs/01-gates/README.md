@@ -9,8 +9,9 @@
 
 ## 第 0 步 环境就绪（Windows，约 30 分钟）
 
-> 本课程实验主力环境 = **Windows（OMEN 笔记本）**：Digital（GUI）+ Icarus Verilog（仿真，含 vvp/GTKWave）+ Git Bash。
-> AI 服务器（Linux）承担长构建/大仿真；Mac 仅作备用。三个环境共享同一仓库（Git 同步）。
+> 实验主力环境四选一（**本机能做的不上服务器**）：Windows（Digital+Icarus）、Mac（Digital+Verilator）、
+> Linux 开发机（WSL/树莓派/单板，iverilog/verilator 小型子集）、AI 服务器（仅重载：全 SoC 仿真/批量扫描）。
+> L1 任意一档都够用；四环境共享同一 GitHub 仓库（Git 同步）。
 
 **Windows 安装（一次性）**：
 1. **Digital**：GitHub Releases 下 `digital.jar`（需 Java 17+，装 Temurin JDK 17），
