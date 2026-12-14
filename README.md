@@ -26,6 +26,12 @@ H1 器件           L1 从开关到逻辑门
 - ⏸ 等硬件：L16/17（Nexys Video 到货 + Vivado）、L18（7020 启动卡）
 - ⚪ stretch：L14 自研核流水线、L22 OpenLane
 
+## 输入源与覆盖
+
+每个 Lab 文档内含「输入源清单与覆盖映射」：声明该 Lab 的知识内容实读自哪些原始资料
+（0007 档案：DDCA 讲义/NPTEL 字幕全文/Patt-Patel 原书/Nand2Tetris 原书/EECS151 字幕/OpenRAM 源码…），
+并列出对应课程章节——**学完实验 = 覆盖那些课程的对应章节**。
+
 ## 目录
 
 - `labs/` — 每个实验一个子目录（RTL + testbench + Makefile + 笔记）

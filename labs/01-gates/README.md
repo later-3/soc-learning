@@ -248,6 +248,28 @@ ANSWER.md 4 题作答
 | TB 编译报错 | 读报错第一行（行号+原因） | 贴给我 |
 | 逻辑 FAIL | 回第 1/2 步查真值表 | 贴 FAIL 行给我 |
 
+## 输入源清单与覆盖映射（实读凭证）
+
+> 本 Lab 的知识内容**不是凭记忆写的**：下列原始文件在 0007 档案
+> `evidence/materials/` 中实读后消化重述。完成本 Lab = 同时覆盖下列课程/书籍的对应章节。
+
+| 知识点 | 输入源（0007 档案路径） | 读取内容 | 对应课程/书章节 |
+|---|---|---|---|
+| K1 MOSFET 开关 | `harris-ddca/slides/DDCArv_Ch1.pdf` | nMOS/pMOS 行为页 | DDCA（Harris《数字设计与计算机体系结构》RISC-V 版）第 1 章；EECS151 Lec2 |
+| K2 CMOS 互补结构 | 同上 + `rtl2gds/01,02-Basic-Concepts-of-IC-*.txt` | 反相器/NAND 结构、静态功耗 | DDCA ch1；NPTEL RTL2GDS Lec01-02；EECS151 Lec2 |
+| K2' 万能门 | `books/Nand2Tetris-Elements-of-Computing-Systems.pdf` ch1 | NAND 单独可构造全部布尔运算 | Nand2Tetris 项目 1 |
+| K3 数字抽象/噪声容限 | `DDCArv_Ch1.pdf`（logic values/noise margins） | 抽象代价与噪声容限 | DDCA ch1；EECS151 Lec2 |
+| 自底向上叙事 | `books/Patt-Patel-Introduction-to-Computing-Systems.pdf`（LC-3 原书）+ Nand2Tetris 原书 | 叙事基准 | LC-3 ch1 / Nand2Tetris ch1 |
+
+**实读凭证**（pdftotext 抽取 DDCA Ch1 原文）：
+```
+    nMOS: pass good 0's, so connect source to GND
+    （DDCArv_Ch1.pdf "Transistors: nMOS/pMOS" 页原文——"NMOS 只拉低"规则的出处）
+```
+Nand2Tetris 原文："Each one of the operations And, Or, and Not can be constructed from it, and it alone"
+
+---
+
 ## 延伸阅读（可选，文档已自包含）
 
 - Digital 项目：github.com/hneemann/Digital
