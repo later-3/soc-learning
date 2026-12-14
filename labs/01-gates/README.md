@@ -7,14 +7,31 @@
 
 ---
 
-## 第 0 步 环境就绪（10 分钟）
-**做**：
+## 第 0 步 环境就绪（Windows，约 30 分钟）
+
+> 本课程实验主力环境 = **Windows（OMEN 笔记本）**：Digital（GUI）+ Icarus Verilog（仿真，含 vvp/GTKWave）+ Git Bash。
+> AI 服务器（Linux）承担长构建/大仿真；Mac 仅作备用。三个环境共享同一仓库（Git 同步）。
+
+**Windows 安装（一次性）**：
+1. **Digital**：GitHub Releases 下 `digital.jar`（需 Java 17+，装 Temurin JDK 17），
+   双击运行：`java -jar digital.jar`；建议做桌面快捷方式。
+2. **Icarus Verilog**：官网下载 iverilog Windows 安装包（含 vvp、GTKWave，
+   安装时勾选"添加到 PATH"）。
+3. **Git + Git Bash**：已装则跳过；仓库克隆到如 `D:\soc-learning`。
+4. 验证（Git Bash 里）：
+   ```bash
+   iverilog -V && vvp -V          # 两个都打印版本 = OK
+   java -jar digital.jar          # 能打开界面 = OK
+   ```
+
+**跑 L1**（Git Bash 中）：
 ```bash
-brew install hneemann--digital        # CMOS 可视化工具（GUI）
-cd ~/Code/soc-learning/labs/01-gates && make run
+cd /d/soc-learning/labs/01-gates
+iverilog -o tb_gates.vvp gates.v tb_gates.v && vvp tb_gates.vvp
 ```
 看到 `=== RESULT: FAIL (not implemented) ===` —— 这就是你的起点，正确。
-**自检**：Digital 能打开？make run 能跑？
+
+**自检**：Digital 能打开？iverilog/vvp 都有版本号？tb 跑出 FAIL 行？
 
 ---
 

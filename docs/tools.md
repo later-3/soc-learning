@@ -55,12 +55,13 @@
 |---|---|---|---|
 | Verilator 5.020 | AI 服务器 | 开源 LGPL | ✅ |
 | xPack riscv-none-elf-gcc | AI 服务器 | 开源 GPL | ✅ |
-| Digital（CMOS 可视化，GUI） | Mac | 开源 (GPL) | 🔵 用户安装（brew install hneemann--digital） |
-| GTKWave + FST dump | AI 服务器 | 开源 | 🔵 待装（apt install gtkwave；Verilator --trace） |
+| Digital（CMOS 可视化，GUI） | **Windows 主力** | 开源 (GPL) | 🔵 用户安装（GitHub Releases digital.jar + Temurin JDK17） |
+| GTKWave | Windows（Icarus 自带）+ AI 服务器 | 开源 | 🔵 Windows 随 Icarus 安装；服务器 apt 待装 |
 | Vivado 2025.2 | AI 服务器 | **免费但闭源**（仅 Xilinx 7 系烧录必需；开源自建可探索 yosys+nextpnr-xilinx） | ⏸ 等直链 |
 | Qt 6.4.2 | AI 服务器 | 开源 (GPL/LGPL) | ✅ |
 | LiteX / VexRiscv / Buildroot / OpenRAM / OpenLane / GTKWave | AI 服务器 | 全开源 | 部分 ✅ |
-| Logisim-evolution（可选替代 Digital） | Mac | 开源 | 可选 |
+| Logisim-evolution（可选替代 Digital） | Windows/Mac | 开源 | 可选
+| Verilator（L2 起需要） | AI 服务器（Windows 亦可用） | 开源 | ✅ 服务器已装 |
 
 ## 全开源程度自查（2026-12-14）
 

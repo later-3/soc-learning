@@ -34,6 +34,12 @@ H1 器件           L1 从开关到逻辑门
 - `docs/` — 课程大纲、决策记录、板卡资料
 - `evidence/` — 验收证据（日志/截图/波形导出）
 
+## 环境（2026-12-14 定）
+
+- **实验主力 = Windows（OMEN）**：Digital + Icarus Verilog（含 GTKWave）+ Git Bash
+- **AI 服务器（Linux）**：长构建/大仿真（Verilator/LiteX/Buildroot），后台跑+写日志
+- 三环境（Windows/Mac/服务器）共享同一 GitHub 仓库
+
 ## 硬件
 
 - Nexys Video（XC7A200T，Digilent 410-316）— 主板
