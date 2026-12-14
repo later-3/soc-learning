@@ -2,6 +2,9 @@
 
 > 层：H1a 器件 ｜ 前置：无 ｜ 投入：6h（读 2h + 做 3h + 答 1h）
 > 参考：Nand2Tetris P1、DDCA §1.4–1.5、hneemann/Digital、HDLBits。
+> **对标**：Nand2Tetris P1（项目即课程、从门开始）+ 一生一芯 F3（数字逻辑前置）。
+> 裁剪说明：不做 Nand2Tetris 的 Java Hardware Simulator（直接用工业开源 Verilator，
+> 见 docs/tools.md 原则③）。
 
 ## 一、前置知识（读什么、读到什么程度）
 
